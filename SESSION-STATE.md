@@ -39,6 +39,14 @@ ran `FromEnv()` + `Validate()` against the compose environment: the only remaini
 `CRYPTO_PROVIDER` and `ATTESTATION_PROVIDER`, which need an owner provider decision. `docker compose config` was
 not run (no Docker on this host).
 
+**Push executed 2026-12-07 (owner instruction).** Docs repo `cmasoftwarecom-cell/Nexus`: `main`
+`be23773..334e5f7`, verified through `origin/main` and `gh api …/commits/main`. Source repo
+`Nexus-Platform-ops/NexusHub`: failed twice with `Repository not found` (embedded PAT, then stored credential);
+commit `8553997` stays local and the verdict remains **UNKNOWN**. The docs push came from a Windows Credential
+Manager credential — generic target `git:https://github.com`, stored user `mawsimailbox-debug` — not the `gh`
+active account, which still reports `push:false`; the destination is **public**. `GITHUB-WRITE-ACCESS-REQUEST.md`
+is marked superseded.
+
 New verified facts: pushed tree contains `.env` (blob `cf053d8…`, differs from worktree `a9d4c1a…`), `.env.sms-test`,
 `desktop.ini`, `evidence-go-coverage.out`, and 180 Chrome-profile files, but **no** email-recovery code and **no**
 migrations 012–016. Tag `v2.0.1-rc1` (10 commits, separate root) is clean and has no push evidence.
