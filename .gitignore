@@ -1,0 +1,52 @@
+﻿# ===== Secrets =====
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.keystore
+*.jks
+credentials.json
+service-account*.json
+secrets/
+**/google-services.json
+**/GoogleService-Info.plist
+
+# ===== Build artifacts =====
+build/
+dist/
+out/
+node_modules/
+*.apk
+*.aab
+*.ipa
+*.exe
+*.dll
+
+# ===== Flutter =====
+.dart_tool/
+.packages
+.pub-cache/
+.pub/
+*.lock
+
+# ===== Go =====
+vendor/
+*.test
+*.out
+
+# ===== IDE =====
+.idea/
+.vscode/
+*.iml
+*.swp
+*~
+
+# ===== OS =====
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ===== Logs =====
+*.log
+logs/
